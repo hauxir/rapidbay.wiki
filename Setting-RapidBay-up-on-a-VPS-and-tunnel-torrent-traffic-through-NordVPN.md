@@ -1,5 +1,3 @@
-# Setting RapidBay up on a VPS and tunnel torrent traffic through NordVPN
-
 **Requirements:**
 * A VPS with shell/SSH access
 * An active account at NordVPN (https://nordvpn.com/)
