@@ -27,7 +27,7 @@ Open the directory:
 cd ~/rapidbay
 ```
 
-Create a file called _**Caddyfile**_ with the following contents(replace yourdomain.com) with your domain/subdomain:
+Create a file called _**Caddyfile**_ with the following contents(replace yourdomain.com with your domain/subdomain):
 ```
 yourdomain.com {
    proxy / nordvpn:5000 {
