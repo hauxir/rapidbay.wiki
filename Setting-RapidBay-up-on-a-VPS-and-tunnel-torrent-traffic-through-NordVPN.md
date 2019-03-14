@@ -1,3 +1,6 @@
+
+# Guide:
+
 **Requirements:**
 * A VPS with shell/SSH access
 * An active account at NordVPN (https://nordvpn.com/)
@@ -5,9 +8,12 @@
 * **Docker** + **docker-compose** installed
   - example guide: https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04
 
-**Guide:**
+
 To do the following you need to SSH into your server
 
+
+
+***
 
 Create a directory to store the project:
 
