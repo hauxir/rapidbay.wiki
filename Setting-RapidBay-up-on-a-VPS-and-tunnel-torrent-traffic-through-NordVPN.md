@@ -4,7 +4,7 @@
 **Requirements:**
 * A VPS with shell/SSH access
 * An active account at NordVPN (https://nordvpn.com/)
-* A domain or subdmomain name pointing to your server IP address (you can get a free subdomain at http://freedns.afraid.org/)
+* A domain or subdmomain name pointing to your server IP address
 * **Docker** + **docker-compose** installed
   - example guide: https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04
 
