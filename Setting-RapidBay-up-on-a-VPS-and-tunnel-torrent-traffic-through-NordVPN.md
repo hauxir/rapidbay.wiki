@@ -51,7 +51,7 @@ services:
       - USER=<YOUR NORDVPN USERNAME/EMAIL>
       - PASS=<YOUR NORDVPN PASSSORD>
       - COUNTRY=<YOUR DESIRED COUNTRY e.g. Netherlands>
-    image: "bubuntux/nordvpn"
+    image: "azinchen/nordvpn"
 
   rapidbay:
     network_mode: "service:nordvpn"
