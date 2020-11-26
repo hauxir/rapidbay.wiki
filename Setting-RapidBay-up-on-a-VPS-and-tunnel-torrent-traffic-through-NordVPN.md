@@ -34,6 +34,11 @@ yourdomain.com {
      transparent
    }
 }
+jackett.yourdomain.com {
+   proxy / jackett:9117 {
+     transparent
+   }
+}
 ```
 
 Create a file called _**docker-compose.yml**_ with the following content:
@@ -51,7 +56,14 @@ services:
       - USER=<YOUR NORDVPN USERNAME/EMAIL>
       - PASS=<YOUR NORDVPN PASSSORD>
       - COUNTRY=<YOUR DESIRED COUNTRY e.g. Netherlands>
+      - JACKETT_HOST=jackett.yourdomain.com
+      - JACKETT_API_KEY=PLACEHOLDER_CHANGE_THIS_LATER
     image: "azinchen/nordvpn"
+
+  jackett:
+    image: linuxserver/jackett
+    volumes:
+      - ./.jackett:/config
 
   rapidbay:
     network_mode: "service:nordvpn"
@@ -74,3 +86,15 @@ Start RapidBay:
 ```bash
 docker-compose up -d
 ```
+
+Navigate to jackett.yourdomain.com, pick search indexers and get your API key.
+
+Update the PLACEHOLDER_CHANGE_THIS_LATER above to the api key.
+
+Again run
+
+```bash
+docker-compose up -d
+```
+
+All set!
