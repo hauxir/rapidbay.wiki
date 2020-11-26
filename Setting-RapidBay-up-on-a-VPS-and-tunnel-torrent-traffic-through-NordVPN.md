@@ -57,9 +57,6 @@ services:
     network_mode: "service:nordvpn"
     image: "hauxir/rapidbay:latest"
     restart: always
-    environment:
-      - USERNAME=<YOUR DESIRED USERNAME FOR RAPIDBAY>
-      - PASSWORD=<YOUR DESIRED PASSWORD FOR RAPIDBAY>
 
   caddy:
     links:
