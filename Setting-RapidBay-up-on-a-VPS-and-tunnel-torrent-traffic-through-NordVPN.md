@@ -68,9 +68,6 @@ services:
     image: "hauxir/rapidbay:latest"
     restart: always
     environment:
-      - USER=<YOUR NORDVPN USERNAME/EMAIL>
-      - PASS=<YOUR NORDVPN PASSSORD>
-      - COUNTRY=<YOUR DESIRED COUNTRY e.g. Netherlands>
       - JACKETT_HOST=jackett.yourdomain.com
       - JACKETT_API_KEY=PLACEHOLDER_CHANGE_THIS_LATER
 
