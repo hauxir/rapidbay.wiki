@@ -66,7 +66,6 @@ services:
   rapidbay:
     network_mode: "service:nordvpn"
     image: "hauxir/rapidbay:latest"
-    restart: always
     environment:
       - JACKETT_HOST=jackett.yourdomain.com
       - JACKETT_API_KEY=PLACEHOLDER_CHANGE_THIS_LATER
