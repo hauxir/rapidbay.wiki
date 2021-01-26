@@ -74,6 +74,7 @@ services:
   caddy:
     links:
       - nordvpn
+      - jackett
     volumes:
       - ./Caddyfile:/etc/Caddyfile
       - .caddy:/root/.caddy
