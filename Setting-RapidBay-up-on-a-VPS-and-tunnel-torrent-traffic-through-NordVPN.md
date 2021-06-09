@@ -30,14 +30,10 @@ cd ~/rapidbay
 Create a file called _**Caddyfile**_ with the following contents(replace yourdomain.com with your domain/subdomain):
 ```
 yourdomain.com {
-   proxy / nordvpn:5000 {
-     transparent
-   }
+ reverse_proxy nordvpn:5000
 }
 jackett.yourdomain.com {
-   proxy / jackett:9117 {
-     transparent
-   }
+ reverse_proxy jackett:9117
 }
 ```
 
@@ -76,12 +72,12 @@ services:
       - nordvpn
       - jackett
     volumes:
-      - ./Caddyfile:/etc/Caddyfile
-      - .caddy:/root/.caddy
+      - ./Caddyfile:/etc/caddy/Caddyfile
+      - .caddy:/data/
     ports:
       - "80:80"
       - "443:443"
-    image: "abiosoft/caddy"
+    image: "caddy:latest"
 ```
 
 Start RapidBay:
