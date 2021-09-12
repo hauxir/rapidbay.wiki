@@ -1,6 +1,6 @@
 # Setting up Rapidbay with Kodi
 
-## 1. Allow Addons for unknown sources
+## 1. Allow Addons from unknown sources
 Head over to Settings -> System -> Add-ons and tick the box Unknown Sources. Tick yes when prompted.
 <img width="720" alt="Screenshot 2021-09-12 at 23 21 56" src="https://user-images.githubusercontent.com/2439255/133005957-38862550-6c39-4f2a-bb26-3146319974a1.png">
 
