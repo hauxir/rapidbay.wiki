@@ -24,6 +24,7 @@ Otherwise simply ```http://your.host/kodi.repo/```
 ## 4. Run the Addon
 ### Head over to Videos -> Video Add-ons
 <img width="720" alt="Screenshot 2021-09-12 at 23 34 45" src="https://user-images.githubusercontent.com/2439255/133006261-ebf6af79-c6eb-4e48-a3b7-2c05639ad990.png">
+
 ### You should now see the Rapidbay addon:
 <img width="720" alt="Screenshot 2021-09-12 at 23 36 12" src="https://user-images.githubusercontent.com/2439255/133006293-6c9ca5c2-0718-44f8-9859-2e9b75c8e3fb.png">
 
