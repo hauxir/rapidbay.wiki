@@ -12,8 +12,8 @@ Head over to Settings -> System -> Add-ons and tick the box Unknown Sources. Tic
 <img width="720" alt="Screenshot 2021-09-12 at 23 25 19" src="https://user-images.githubusercontent.com/2439255/133006047-f71bf324-0b4d-452b-a7e0-8d0d28ca01fa.png">
 
 ###
-If you have a password set input http://kodi:<RAPIDBAY_PASSWORD>@your.host/kodi.repo/
-Otherwise simply http://your.host/kodi.repo/
+If you have a password set input ```http://kodi:<RAPIDBAY_PASSWORD>@your.host/kodi.repo/```
+Otherwise simply ```http://your.host/kodi.repo/```
 ### Hit OK
 
 ## 3. Install the Addon
